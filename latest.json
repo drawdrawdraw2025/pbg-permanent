@@ -1,8 +1,8 @@
 {
-  "cid": "QmU3y1X1CpDi38iwMbrdbBy9gJRYVWnKJG26Ld9yEck6kY",
-  "updated": "2026-12-26T09:11:59Z",
+  "cid": "QmcY8r7MRaW4EQaAGeC1tS4iJx1AKqcMznPamrtgcVKQiG",
+  "updated": "2026-12-26T09:35:46Z",
   "bucket": "pbg-mmindpower-eth",
-  "gateway": "https://ipfs.filebase.io/ipfs/QmU3y1X1CpDi38iwMbrdbBy9gJRYVWnKJG26Ld9yEck6kY",
+  "gateway": "https://ipfs.filebase.io/ipfs/QmcY8r7MRaW4EQaAGeC1tS4iJx1AKqcMznPamrtgcVKQiG",
   "source_repo": "drawdrawdraw2025/pbg-mmindpower-eth",
-  "commit": "ad015f9b5ff4b1d969a8e88e518e4b1f389227c7"
+  "commit": "a4d4c07bb87fc9484dd6d02999331ad92183d7a5"
 }
